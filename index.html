@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conecta Empleo | Estudiantes y Recién Egresados</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./index.html" class="brand">
+          <span class="brand-badge">CE</span>
+          <span>Conecta Empleo</span>
+        </a>
+        <nav class="nav-segment" aria-label="Navegación entre segmentos">
+          <a href="./index.html" class="active" aria-current="page"
+            >1. Estudiantes y Egresados</a
+          >
+          <a href="./profesionales.html">2. Profesionales</a>
+          <a href="./accesible.html">3. Interfaz Accesible</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido-principal" class="container">
+      <section class="page-intro">
+        <h1>Hola, Andrea — Oportunidades para tu primer impulso profesional</h1>
+        <p>
+          Verifica tus requisitos antes de postular, traduce términos técnicos y
+          fortalece las competencias que buscan las empresas.
+        </p>
+      </section>
+      <section class="card" aria-label="Búsqueda y clasificación múltiple">
+        <div class="search-bar">
+          <label for="busqueda-s1" class="skip-link"
+            >Buscar puesto o habilidad</label
+          >
+          <input
+            id="busqueda-s1"
+            class="input-text"
+            type="search"
+            placeholder="Buscar prácticas, puesto junior o habilidad (ej. UX, SQL, Excel)..."
+          />
+          <button id="btn-buscar-s1" type="button" class="btn btn-primary">
+            Buscar vacantes
+          </button>
+        </div>
+        <div class="chip-list" role="group" aria-label="Filtros rápidos">
+          <button type="button" class="chip active" data-filter="todos">
+            Todas
+          </button>
+          <button type="button" class="chip" data-filter="cumple">
+            Cumplo 100% requisitos
+          </button>
+          <button type="button" class="chip" data-filter="remoto">
+            Remoto
+          </button>
+          <button type="button" id="toggle-glosario" class="chip">
+            Lenguaje sencillo: Activado
+          </button>
+        </div>
+      </section>
+      <div class="main-grid">
+        <section aria-label="Vacantes con verificador previo de requisitos">
+          <article
+            class="card vacante-card"
+            data-cumple="si"
+            data-modalidad="remoto"
+          >
+            <h2>Practicante Preprofesional de Diseño UX/UI</h2>
+            <div class="meta-row">
+              <span>TechPerú S.A.C.</span>
+              <span>Modalidad: Remoto</span>
+              <span class="deadline">Vence en 2 días (18 Dic)</span>
+            </div>
+            <span class="badge-ok"
+              >✓ Cumples 3 de 3 requisitos indispensables</span
+            >
+            <p
+              class="descripcion-jerga"
+              data-simple="Apoyarás creando bocetos de pantallas, ordenando menús y probando si la web es fácil de usar para las personas."
+              data-tecnico="Soporte en wireframing, arquitectura de información y usability testing iterativo en sprints ágiles."
+            >
+              Apoyarás creando bocetos de pantallas, ordenando menús y probando
+              si la web es fácil de usar para las personas.
+            </p>
+            <div class="info-box">
+              <strong>Glosario rápido:</strong> <em>Wireframe</em> = boceto
+              estructural de una pantalla antes del diseño final.
+            </div>
+            <div class="btn-group">
+              <button
+                type="button"
+                class="btn btn-primary btn-postular-rapido"
+                data-puesto="Practicante UX/UI"
+                data-codigo="CE-204"
+              >
+                Postular en 1 clic (perfil guardado)
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline btn-guardar-oferta"
+                data-puesto="Practicante UX/UI (Vence 18 Dic)"
+              >
+                ☆ Guardar con alerta
+              </button>
+            </div>
+            <div class="status-banner" role="status" aria-live="polite"></div>
+          </article>
+          <article
+            class="card vacante-card"
+            data-cumple="no"
+            data-modalidad="hibrido"
+          >
+            <h2>Analista Junior de Datos</h2>
+            <div class="meta-row">
+              <span>FinData Latam</span>
+              <span>Modalidad: Híbrido (Lima)</span>
+              <span class="deadline">Vence en 5 días (21 Dic)</span>
+            </div>
+            <span class="badge-warn"
+              >! Alerta preventiva: Te falta 1 requisito indispensable (SQL
+              intermedio)</span
+            >
+            <p
+              class="descripcion-jerga"
+              data-simple="Organizarás tablas de información para ayudar al equipo a tomar decisiones con gráficos claros."
+              data-tecnico="Extracción ETL en SQL Server, modelado relacional y dashboards KPI en Power BI."
+            >
+              Organizarás tablas de información para ayudar al equipo a tomar
+              decisiones con gráficos claros.
+            </p>
+            <div class="btn-group">
+              <button
+                type="button"
+                class="btn btn-secondary btn-ver-curso"
+                data-curso="Taller gratuito de SQL desde cero (8 horas)"
+              >
+                Ver curso puente recomendado
+              </button>
+              <button
+                type="button"
+                class="btn btn-outline btn-guardar-oferta"
+                data-puesto="Analista Junior de Datos (Vence 21 Dic)"
+              >
+                ☆ Guardar para después
+              </button>
+            </div>
+            <div class="status-banner" role="status" aria-live="polite"></div>
+          </article>
+        </section>
+        <aside aria-label="Asistente IA de brechas y seguimiento">
+          <section class="card ai-panel" id="panel-ia-s1">
+            <span class="badge-ai">Sugerido por IA · Estimación</span>
+            <h2>Asistente de Brechas de Competencias</h2>
+            <p>
+              Según tu carrera (Ingeniería de Software) y las vacantes que
+              revisas, reforzar estas habilidades puede aumentar tu
+              elegibilidad:
+            </p>
+            <ul id="lista-rutas-ia">
+              <li>
+                <strong>Prototipado en Figma</strong> — Curso gratuito (6h) ·
+                Relevante para 4 vacantes UX.
+              </li>
+              <li>
+                <strong>SQL básico a intermedio</strong> — Certificación corta
+                (8h) · Desbloquea vacantes de Datos.
+              </li>
+            </ul>
+            <div class="info-box" id="explicacion-ia-s1" hidden>
+              <strong>¿Por qué veo estas recomendaciones?</strong> La IA comparó
+              tus habilidades declaradas con los requisitos frecuentes de
+              vacantes junior de los últimos 30 días. Puedes modificar los
+              criterios debajo o desactivar esta asistencia.
+            </div>
+            <div
+              class="chip-list"
+              aria-label="Criterios activos del recomendador"
+            >
+              <button type="button" class="chip active criterio-ia">
+                Diseño UX/UI ×
+              </button>
+              <button type="button" class="chip active criterio-ia">
+                Análisis de Datos ×
+              </button>
+              <button type="button" class="chip active criterio-ia">
+                Remoto ×
+              </button>
+            </div>
+            <div class="btn-group">
+              <button
+                type="button"
+                id="btn-explicar-ia-s1"
+                class="btn btn-outline"
+              >
+                ¿Por qué veo esto?
+              </button>
+              <button
+                type="button"
+                id="btn-desactivar-ia-s1"
+                class="btn btn-outline"
+              >
+                Pausar sugerencias IA
+              </button>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Mis Postulaciones y Recordatorios</h2>
+            <ul id="lista-postulaciones-s1">
+              <li>
+                <strong>Practicante Web Front-End</strong> —
+                <span class="badge-ok">Recibido (#CE-189)</span>
+              </li>
+            </ul>
+            <p>
+              <small
+                >Tus datos académicos y CV están guardados para evitar
+                formularios repetitivos.</small
+              >
+            </p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      Conecta Empleo · Plataforma UX/UI centrada en el usuario · Paleta
+      accesible 60-30-10
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

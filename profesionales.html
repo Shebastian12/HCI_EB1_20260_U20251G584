@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conecta Empleo | Profesionales y Reconversión Laboral</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./index.html" class="brand">
+          <span class="brand-badge">CE</span>
+          <span>Conecta Empleo</span>
+        </a>
+        <nav class="nav-segment" aria-label="Navegación entre segmentos">
+          <a href="./index.html">1. Estudiantes y Egresados</a>
+          <a href="./profesionales.html" class="active" aria-current="page"
+            >2. Profesionales</a
+          >
+          <a href="./accesible.html">3. Interfaz Accesible</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido-principal" class="container">
+      <section class="page-intro">
+        <h1>
+          Panel Profesional — Compara oportunidades y explora nuevos sectores
+        </h1>
+        <p>
+          Evalúa condiciones lado a lado, sigue el estado real de tus procesos y
+          controla quién accede a tu información.
+        </p>
+      </section>
+      <section
+        class="card ai-panel"
+        aria-label="Motor IA de Reconversión Laboral"
+      >
+        <span class="badge-ai">IA Explicable · Reconversión Laboral</span>
+        <h2>Mapeo de Habilidades Transferibles (Controlado por el usuario)</h2>
+        <p>
+          La IA estima oportunidades compatibles en otros sectores a partir de
+          tus criterios. Los porcentajes son referenciales y puedes editarlos en
+          cualquier momento.
+        </p>
+        <div class="search-bar">
+          <label for="salario-minimo"
+            >Salario mínimo (S/):
+            <input
+              id="salario-minimo"
+              type="number"
+              class="input-text"
+              value="5500"
+              min="1500"
+              step="500"
+            />
+          </label>
+          <label for="sector-destino"
+            >Sector a explorar:
+            <select id="sector-destino" class="select-field">
+              <option value="fintech">
+                Fintech / Productos Digitales (~84% afinidad estimada)
+              </option>
+              <option value="edtech">
+                EdTech / Gestión Educativa (~79% afinidad estimada)
+              </option>
+              <option value="logistica">
+                Logística y Operaciones (~88% afinidad estimada)
+              </option>
+            </select>
+          </label>
+        </div>
+        <div
+          class="chip-list"
+          aria-label="Habilidades transferibles seleccionadas"
+        >
+          <button type="button" class="chip active skill-transfer">
+            Gestión de Proyectos ✓
+          </button>
+          <button type="button" class="chip active skill-transfer">
+            Análisis de Indicadores ✓
+          </button>
+          <button type="button" class="chip active skill-transfer">
+            Liderazgo de Equipos ✓
+          </button>
+        </div>
+        <div class="btn-group">
+          <button
+            type="button"
+            id="btn-actualizar-ia-s2"
+            class="btn btn-primary"
+          >
+            Actualizar criterios IA
+          </button>
+          <button
+            type="button"
+            id="btn-descartar-ia-s2"
+            class="btn btn-outline"
+          >
+            Descartar recomendación
+          </button>
+        </div>
+        <div
+          id="estado-ia-s2"
+          class="status-banner"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </section>
+      <div class="main-grid">
+        <section
+          class="card"
+          aria-label="Comparador multicriterio de oportunidades"
+        >
+          <h2>Comparador Multicriterio (Lado a lado)</h2>
+          <p>
+            Compara remuneración, modalidad, ubicación, beneficios y crecimiento
+            antes de postular.
+          </p>
+          <div class="table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Criterio</th>
+                  <th>Product Operations (FintechLab)</th>
+                  <th>Líder de Mejora Continua (BancoSol)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Remuneración</strong></td>
+                  <td>S/ 6,800 mensuales</td>
+                  <td>S/ 7,200 mensuales</td>
+                </tr>
+                <tr>
+                  <td><strong>Modalidad</strong></td>
+                  <td>100% Remoto</td>
+                  <td>Híbrido (2 días oficina)</td>
+                </tr>
+                <tr>
+                  <td><strong>Ubicación</strong></td>
+                  <td>Lima / Nacional</td>
+                  <td>San Isidro, Lima</td>
+                </tr>
+                <tr>
+                  <td><strong>Beneficios</strong></td>
+                  <td>EPS 100% + Bono formación</td>
+                  <td>Bono desempeño + Utilidades</td>
+                </tr>
+                <tr>
+                  <td><strong>Crecimiento</strong></td>
+                  <td>Alto (Línea a Product Manager)</td>
+                  <td>Medio-Alto (Jefatura en 18 meses)</td>
+                </tr>
+                <tr>
+                  <td><strong>Afinidad IA (Est.)</strong></td>
+                  <td id="afinidad-a">84% (3/3 habilidades transferibles)</td>
+                  <td>88% (Sector actual)</td>
+                </tr>
+                <tr>
+                  <td><strong>Acción</strong></td>
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-primary btn-postular-s2"
+                      data-oferta="Product Operations - FintechLab"
+                    >
+                      Postular
+                    </button>
+                  </td>
+                  <td>
+                    <button
+                      type="button"
+                      class="btn btn-primary btn-postular-s2"
+                      data-oferta="Líder de Mejora Continua - BancoSol"
+                    >
+                      Postular
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div
+            id="estado-comp-s2"
+            class="status-banner"
+            role="status"
+            aria-live="polite"
+          ></div>
+        </section>
+        <aside aria-label="Seguimiento de postulaciones y privacidad">
+          <section class="card">
+            <h2>Seguimiento en Vivo</h2>
+            <div>
+              <strong>Líder de Producto — BancoSol</strong>
+              <ul class="timeline" aria-label="Estado del proceso">
+                <li class="done">1. Recibido</li>
+                <li class="done">2. En revisión</li>
+                <li class="current">3. Entrevista</li>
+                <li>4. Decisión</li>
+              </ul>
+              <p>
+                <small
+                  >Próxima cita: Jueves 10:00 a.m. · Actualizado hoy.</small
+                >
+              </p>
+            </div>
+            <hr />
+            <div>
+              <strong>Coordinador de Operaciones — AndesTech</strong>
+              <ul class="timeline" aria-label="Estado del proceso">
+                <li class="done">1. Recibido</li>
+                <li class="current">2. En revisión</li>
+                <li>3. Entrevista</li>
+                <li>4. Decisión</li>
+              </ul>
+              <p>
+                <small>Tiempo estimado de respuesta: 3 días hábiles.</small>
+              </p>
+            </div>
+          </section>
+          <section class="card">
+            <h2>Centro de Privacidad (Control de datos)</h2>
+            <p>
+              <small
+                >Define exactamente quién puede ver tu CV y certificados.</small
+              >
+            </p>
+            <div class="toggle-row">
+              <label for="priv-verificadas"
+                >Solo empresas verificadas ven mi perfil</label
+              >
+              <input type="checkbox" id="priv-verificadas" checked />
+            </div>
+            <div class="toggle-row">
+              <label for="priv-documentos"
+                >Pedir confirmación antes de compartir certificados</label
+              >
+              <input type="checkbox" id="priv-documentos" checked />
+            </div>
+            <div class="toggle-row">
+              <label for="priv-salario"
+                >Ocultar pretensión salarial a reclutadores externos</label
+              >
+              <input type="checkbox" id="priv-salario" />
+            </div>
+            <div
+              id="estado-privacidad"
+              class="status-banner success visible"
+              role="status"
+            >
+              Privacidad activa: 2 empresas verificadas autorizadas.
+            </div>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      Conecta Empleo · Transparencia en procesos de selección y privacidad bajo
+      tu control
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

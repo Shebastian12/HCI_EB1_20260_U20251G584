@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conecta Empleo | Interfaz Accesible y Multimodal</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal"
+      >Saltar al contenido principal</a
+    >
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./index.html" class="brand">
+          <span class="brand-badge">CE</span>
+          <span>Conecta Empleo</span>
+        </a>
+        <nav class="nav-segment" aria-label="Navegación entre segmentos">
+          <a href="./index.html">1. Estudiantes y Egresados</a>
+          <a href="./profesionales.html">2. Profesionales</a>
+          <a href="./accesible.html" class="active" aria-current="page"
+            >3. Interfaz Accesible</a
+          >
+        </nav>
+      </div>
+    </header>
+    <section
+      class="a11y-bar"
+      aria-label="Controles de accesibilidad en un clic"
+    >
+      <div class="a11y-inner">
+        <div class="a11y-group">
+          <strong>Tamaño de letra:</strong>
+          <button
+            type="button"
+            class="btn btn-outline btn-font"
+            data-size="16px"
+          >
+            A Normal
+          </button>
+          <button
+            type="button"
+            class="btn btn-outline btn-font"
+            data-size="19px"
+          >
+            A+ Grande
+          </button>
+          <button
+            type="button"
+            class="btn btn-outline btn-font"
+            data-size="22px"
+          >
+            A++ Extra
+          </button>
+        </div>
+        <div class="a11y-group">
+          <button
+            type="button"
+            id="btn-contraste"
+            class="btn btn-secondary"
+            aria-pressed="false"
+          >
+            ◐ Alto contraste
+          </button>
+          <button type="button" id="btn-leer-pagina" class="btn btn-primary">
+            🔊 Escuchar resumen
+          </button>
+        </div>
+      </div>
+    </section>
+    <main id="contenido-principal" class="container">
+      <section class="page-intro">
+        <h1>Búsqueda de empleo clara, guiada y accesible</h1>
+        <p>
+          Usa botones grandes, teclado o asistencia por voz bajo tu control. Tus
+          datos se guardan automáticamente en cada paso.
+        </p>
+      </section>
+      <section
+        class="card ai-panel"
+        aria-label="Interfaz emergente multimodal por voz y lectura fácil"
+      >
+        <span class="badge-ai">Interfaz Multimodal · Voz + Lectura Fácil</span>
+        <h2>Asistencia por Voz (se activa solo cuando tú lo decides)</h2>
+        <p id="estado-microfono">
+          <strong>Estado del micrófono:</strong> Apagado. Presiona "Dictar
+          búsqueda" para simular dictado o escribe directamente abajo.
+        </p>
+        <div class="search-bar">
+          <label for="texto-voz" class="skip-link"
+            >Transcripción editable de tu búsqueda</label
+          >
+          <input
+            id="texto-voz"
+            class="input-text"
+            type="text"
+            value="Busco trabajo administrativo cerca de Surco"
+          />
+          <button type="button" id="btn-dictar-voz" class="btn btn-primary">
+            🎤 Dictar búsqueda
+          </button>
+          <button type="button" id="btn-buscar-voz" class="btn btn-secondary">
+            Confirmar búsqueda
+          </button>
+        </div>
+        <div
+          id="feedback-voz"
+          class="status-banner"
+          role="status"
+          aria-live="polite"
+        ></div>
+      </section>
+      <div class="main-grid">
+        <section class="card" aria-label="Postulación guiada paso a paso">
+          <h2>Postulación Guiada: Asistente Administrativo (Surco)</h2>
+          <div class="steps-indicator" aria-label="Progreso de postulación">
+            <div class="step-pill active" id="pill-1">Paso 1: Mis datos</div>
+            <div class="step-pill" id="pill-2">Paso 2: Requisitos</div>
+            <div class="step-pill" id="pill-3">Paso 3: Revisar y Enviar</div>
+          </div>
+          <form id="form-guiado" novalidate>
+            <div class="step-panel active" id="paso-1">
+              <p>
+                <strong>Tus datos ya están guardados</strong> para que no los
+                escribas dos veces. Solo verifícalos:
+              </p>
+              <div class="form-field">
+                <label for="nombre-s3">Nombre completo</label>
+                <input
+                  id="nombre-s3"
+                  class="input-text"
+                  type="text"
+                  value="Carlos Mendoza Ríos"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="celular-s3"
+                  >Teléfono celular (9 dígitos, solo números)</label
+                >
+                <input
+                  id="celular-s3"
+                  class="input-text"
+                  type="tel"
+                  value="987654321"
+                  aria-describedby="error-celular"
+                  required
+                />
+                <div id="error-celular" class="error-msg" role="alert"></div>
+              </div>
+              <div class="btn-group">
+                <button
+                  type="button"
+                  id="btn-ir-paso-2"
+                  class="btn btn-primary"
+                >
+                  Continuar al Paso 2 →
+                </button>
+              </div>
+            </div>
+            <div class="step-panel" id="paso-2">
+              <p>
+                <strong
+                  >Verificación clara de requisitos (Lectura fácil):</strong
+                >
+              </p>
+              <ul>
+                <li>✓ Vivir en Lima o distritos cercanos (Cumplido).</li>
+                <li>
+                  ✓ Manejo básico de computadora y correo electrónico
+                  (Cumplido).
+                </li>
+                <li>
+                  ✓ Disponibilidad de lunes a viernes, de 9:00 a.m. a 5:00 p.m.
+                </li>
+              </ul>
+              <div class="btn-group">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-volver"
+                  data-target="1"
+                >
+                  ← Volver al Paso 1
+                </button>
+                <button
+                  type="button"
+                  id="btn-ir-paso-3"
+                  class="btn btn-primary"
+                >
+                  Continuar al Paso 3 →
+                </button>
+              </div>
+            </div>
+            <div class="step-panel" id="paso-3">
+              <div class="info-box">
+                <strong>Revisión final antes de enviar (Control total):</strong
+                ><br />
+                Oferta: Asistente Administrativo — Centro Cultural Surco.<br />
+                Postulante:
+                <span id="resumen-nombre">Carlos Mendoza Ríos</span> · Celular:
+                <span id="resumen-celular">987654321</span>.<br />
+                <em
+                  >No enviaremos tu información hasta que presiones "Confirmar y
+                  Enviar".</em
+                >
+              </div>
+              <div class="btn-group">
+                <button
+                  type="button"
+                  class="btn btn-outline btn-volver"
+                  data-target="2"
+                >
+                  ← Volver al Paso 2
+                </button>
+                <button type="submit" class="btn btn-primary">
+                  ✓ Confirmar y Enviar Postulación
+                </button>
+              </div>
+            </div>
+          </form>
+          <div
+            id="confirmacion-s3"
+            class="status-banner"
+            role="status"
+            aria-live="polite"
+          ></div>
+        </section>
+        <aside
+          class="card"
+          aria-label="Mis ofertas guardadas con fechas claras"
+        >
+          <h2>Mis Ofertas Guardadas</h2>
+          <p>
+            <small
+              >Todas tus ofertas reunidas en un solo lugar, sin depender de
+              capturas de pantalla.</small
+            >
+          </p>
+          <div class="card">
+            <h3>Asistente Administrativo</h3>
+            <p>
+              <strong>Sueldo:</strong> S/ 2,200 · Presencial (Surco)<br />
+              <span class="deadline"
+                >Fecha límite: Viernes 18 de diciembre</span
+              >
+            </p>
+            <span class="badge-warn">Estado: Pendiente de envío</span>
+          </div>
+          <div class="card">
+            <h3>Auxiliar de Biblioteca</h3>
+            <p>
+              <strong>Sueldo:</strong> S/ 2,000 · Presencial (Miraflores)<br />
+              <span>Postulado el 10 de diciembre</span>
+            </p>
+            <span class="badge-ok">✓ Enviada correctamente (#CE-309)</span>
+          </div>
+        </aside>
+      </div>
+    </main>
+    <footer class="site-footer">
+      Conecta Empleo · Diseñado bajo pautas WCAG 2.2 AA · Navegable 100% con
+      teclado o voz
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
